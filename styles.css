@@ -1146,3 +1146,98 @@ body.lightbox-open {
 .search-control .search-toggle span {
   transform: translate(4px, 2px);
 }
+
+/* ART OF MOTION — BOOKING INQUIRY FORM */
+
+.booking-form {
+  width: 100%;
+  max-width: 650px;
+  margin-top: 45px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.form-field label {
+  color: #aeb4ba;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.7px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 16px;
+  border: 1px solid rgba(210, 216, 222, 0.2);
+  border-radius: 0;
+  outline: none;
+  background: #17191c;
+  color: #f0f0ed;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.25s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #aeb4ba;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #777e85;
+}
+
+.form-field select {
+  color-scheme: dark;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.booking-form button {
+  cursor: pointer;
+  font-family: 'DM Mono', monospace;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .booking-form {
+    margin-top: 35px;
+  }
+}
+
+/* BOOKING FORM BUTTON FINISH */
+
+.booking-form button.contact-link {
+  appearance: none;
+  background: transparent;
+  color: #f0f0ed;
+  border: 1px solid rgba(210, 216, 222, 0.3);
+  text-align: left;
+}
+
+.booking-form button.contact-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #b9bec3;
+}

@@ -229,12 +229,69 @@
       discuss an idea, I'd like to hear about it.
     </p>
 
-    <a
-      href="mailto:artofmotion.ms@gmail.com"
-      class="contact-link"
-    >
-      GET IN TOUCH <span>↗</span>
-    </a>
+    
+<form
+  class="booking-form"
+  action="https://formspree.io/f/xgakgvnp"
+  method="POST"
+>
+  <div class="form-row">
+    <div class="form-field">
+      <label for="name">YOUR NAME</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Your name"
+        required
+      >
+    </div>
+
+    <div class="form-field">
+      <label for="email">EMAIL ADDRESS</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Your email"
+        required
+      >
+    </div>
+  </div>
+
+  <div class="form-field">
+    <label for="shoot-type">TYPE OF PHOTOGRAPHY</label>
+    <select id="shoot-type" name="shoot_type" required>
+      <option value="" disabled selected>Select a category</option>
+      <option>Automotive</option>
+      <option>Sports</option>
+      <option>Portrait</option>
+      <option>Architecture</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="form-field">
+    <label for="date">PREFERRED DATE</label>
+    <input type="date" id="date" name="preferred_date">
+  </div>
+
+  <div class="form-field">
+    <label for="message">TELL ME ABOUT YOUR PROJECT</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      placeholder="Tell me what you have in mind..."
+      required
+    ></textarea>
+  </div>
+
+  <button type="submit" class="contact-link">
+    SEND INQUIRY <span>↗</span>
+  </button>
+</form>
+
   </div>
 
   <div class="contact-footer">
